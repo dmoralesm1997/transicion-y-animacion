@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Animación de cuadrado</title>
+    <style>
+        /* Estilo del cuadrado */
+        .cuadro {
+            width: 100px;
+            height: 100px;
+            background-color: red;
+            position: relative;
+            animation-name: mover;
+            animation-duration: 3s;
+            animation-iteration-count: infinite; /* para que no pare */
+            animation-direction: alternate; /* para que vaya y vuelva */
+        }
+
+        /* Definición del movimiento */
+        @keyframes mover {
+            from {
+                left: 0;
+            }
+            to {
+                left: 400px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="cuadro"></div>
+
+</body>
+</html>
